@@ -1,0 +1,46 @@
+# NuLimitz Marketing
+
+> NuLimitz Marketing is an AI powered marketing agency for small businesses in North Central West Virginia. It builds websites that bring local leads, with local SEO, AI search setup, social media, short promo videos, logo design, and AI automation.
+
+## Services
+
+- Websites: fast, mobile friendly sites that show up on Google, plus Google Business listing cleanup.
+- Local SEO: city and trade pages for Bridgeport, Clarksburg, Fairmont, and Morgantown, WV.
+- AI search: direct-answer FAQs and LocalBusiness, Service, and FAQ schema so assistants like ChatGPT, Grok, and Claude can understand and cite the business.
+- Lead capture: a 3-field quote form so visitors can request a free quote.
+- Social media: regular Facebook and Instagram posts written and scheduled.
+- Promo videos: short videos for Reels, TikTok, and Facebook.
+- Logo design: custom logo, favicons, and a simple brand kit.
+- AI automation: follow-up by email and text, website assistant, missed-call text back, review requests, booking reminders, and lead tagging.
+- Optional lead rental: businesses can choose the full NuLimitz website and SEO package, or test exclusive local leads first.
+
+## Service area
+
+Bridgeport, Clarksburg, Fairmont, and Morgantown, West Virginia.
+
+## Contact
+
+- Email: hello@nulimitz.com
+- Free quote: https://nulimitz.com/#quote
+
+## Pages
+
+- [Home](https://nulimitz.com/): Websites that bring local leads.
+- [Areas we serve](https://nulimitz.com/areas/): North Central WV hub.
+- [Bridgeport](https://nulimitz.com/areas/bridgeport/): Websites and local leads for Bridgeport, WV businesses.
+- [Clarksburg](https://nulimitz.com/areas/clarksburg/): Websites and local leads for Clarksburg, WV businesses.
+- [Fairmont](https://nulimitz.com/areas/fairmont/): Websites and local leads for Fairmont, WV businesses.
+- [Morgantown](https://nulimitz.com/areas/morgantown/): Websites and local leads for Morgantown, WV businesses.
+- [Bridgeport paving and asphalt](https://nulimitz.com/areas/bridgeport/paving/): Flagship trade and city page for paving contractors in Bridgeport, WV.
+- [Trades](https://nulimitz.com/trades/): Trades hub.
+- [Paving and asphalt](https://nulimitz.com/trades/paving-and-asphalt/)
+- [Roofing](https://nulimitz.com/trades/roofing/)
+- [Excavation and septic](https://nulimitz.com/trades/excavation-and-septic/)
+- [Trailers and equipment](https://nulimitz.com/trades/trailers-and-equipment/)
+- [AI Automation](https://nulimitz.com/ai-automation/)
+- [Blog](https://nulimitz.com/blog/)
+
+## Notes
+
+- NuLimitz does not publish prices on its website. Every project starts with a free quote, and NuLimitz can build a free sample homepage first.
+- Sample builds in the portfolio are examples, not client sites.
